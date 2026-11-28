@@ -1,0 +1,43 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - link "MẸO Sương Lĩnh" [ref=f4e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f4e5]:
+        - link "Ba lớp" [ref=f4e6] [cursor=pointer]:
+          - /url: /#lop
+        - link "Đăng nhập" [ref=f4e7] [cursor=pointer]:
+          - /url: /dang-nhap
+        - link "Tài khoản" [ref=f4e8] [cursor=pointer]:
+          - /url: /tai-khoan
+  - main [ref=f4e9]:
+    - generic [ref=f4e44]:
+      - heading "Đăng nhập" [level=1] [ref=f4e46]
+      - generic [ref=f4e47]:
+        - generic [ref=f4e48]:
+          - heading "Đã có tài khoản" [level=2] [ref=f4e49]
+          - generic [ref=f4e50]: Tên đăng nhập
+          - textbox "Tên đăng nhập" [ref=f4e51]
+          - generic [ref=f4e52]: Mật khẩu
+          - textbox "Mật khẩu" [ref=f4e53]
+          - button "Đăng nhập" [ref=f4e55] [cursor=pointer]
+        - generic [ref=f4e56]:
+          - heading "Tạo tài khoản mới" [level=2] [ref=f4e57]
+          - generic [ref=f4e58]: Tên đăng nhập (3 đến 50 ký tự)
+          - textbox "Tên đăng nhập (3 đến 50 ký tự)" [ref=f4e59]
+          - generic [ref=f4e60]: Mật khẩu (từ 6 ký tự)
+          - textbox "Mật khẩu (từ 6 ký tự)" [ref=f4e61]
+          - button "Tạo tài khoản" [ref=f4e63] [cursor=pointer]
+  - contentinfo [ref=f4e27]:
+    - generic [ref=f4e28]:
+      - strong [ref=f4e29]: MẸO Sương Lĩnh
+      - generic [ref=f4e30]:
+        - link "Đăng nhập" [ref=f4e31] [cursor=pointer]:
+          - /url: /dang-nhap
+        - text: ·
+        - link "Tài khoản" [ref=f4e32] [cursor=pointer]:
+          - /url: /tai-khoan
+      - link "Nguồn ảnh" [ref=f4e34] [cursor=pointer]:
+        - /url: /nguon-anh
+  - button "Open Next.js Dev Tools" [ref=f4e40] [cursor=pointer]
+  - alert [ref=f4e64]: ĐĂNG NHẬP

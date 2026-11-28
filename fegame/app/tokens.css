@@ -1,0 +1,54 @@
+:root {
+  /* Màu */
+  --bg: #0d0f0e;
+  --bg-deep: #141916;
+  --bg-mist: #3a4640;
+  --panel: #161a18;
+  --line: #2a312d;
+  --text: #e9e6dc;
+  --muted: #9aa39d;
+  --accent: #e8903a;
+  --on-accent: #1a1208;
+  --ok: #5fd08a;
+  --danger: #ff6b5e;
+
+  /* Font */
+  --font-body: var(--font-barlow), system-ui, sans-serif;
+  --font-head: var(--font-barlow-condensed), system-ui, sans-serif;
+  --fs-hero: clamp(2.8rem, 9vw, 6rem);
+  --fs-h2: clamp(1.8rem, 5vw, 2.6rem);
+  --fs-h3: 1.25rem;
+  --fs-body: 1rem;
+  --fs-stat: 1.6rem;
+  --fs-small: .85rem;
+  --fs-fine: .9rem;
+  --lh-body: 1.6;
+  --lh-head: 1.05;
+  --tracking: .04em;
+
+  /* Khoảng cách */
+  --space-0: 0;
+  --space-1: .3rem;
+  --space-2: .5rem;
+  --space-3: .8rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --gap: var(--space-5);
+
+  /* Bố cục */
+  --max: 1100px;
+  --table-min: 640px;
+  --border-width: 1px;
+  --outline-width: 2px;
+  --outline-offset: 2px;
+  --hero-height: 80vh;
+  --frame-ratio: 16 / 9;
+  --portrait-ratio: 4 / 5;
+  --measure-short: 46ch;
+  --measure-long: 62ch;
+  --card-min: 180px;
+  --class-col: 220px;
+}

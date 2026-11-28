@@ -1,0 +1,47 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - link "MẸO Sương Lĩnh" [ref=f4e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f4e5]:
+        - link "Ba lớp" [ref=f4e6] [cursor=pointer]:
+          - /url: /#lop
+        - link "Đăng nhập" [ref=f4e7] [cursor=pointer]:
+          - /url: /dang-nhap
+        - link "Tài khoản" [ref=f4e8] [cursor=pointer]:
+          - /url: /tai-khoan
+  - main [ref=f4e9]:
+    - generic [ref=f4e10]:
+      - generic [ref=f4e11]:
+        - generic [ref=f4e12]:
+          - heading "Nhân vật của bạn" [level=1] [ref=f4e13]
+          - generic [ref=f4e14]:
+            - text: "Tài khoản:"
+            - strong
+        - button "Đăng xuất" [ref=f4e15] [cursor=pointer]
+      - generic [ref=f4e16]:
+        - heading "Tạo nhân vật" [level=2] [ref=f4e17]
+        - generic [ref=f4e18]:
+          - generic [ref=f4e19]:
+            - generic [ref=f4e20]: Tên nhân vật (2 đến 50 ký tự)
+            - textbox "Tên nhân vật (2 đến 50 ký tự)" [ref=f4e21]
+          - generic [ref=f4e22]:
+            - generic [ref=f4e23]: Lớp
+            - combobox "Lớp" [ref=f4e24]:
+              - option "Warrior" [selected]
+              - option "Mage"
+              - option "Archer"
+          - button "Tạo nhân vật" [ref=f4e25] [cursor=pointer]
+      - paragraph [ref=f4e26]: Đang tải nhân vật…
+  - contentinfo [ref=f4e27]:
+    - generic [ref=f4e28]:
+      - strong [ref=f4e29]: MẸO Sương Lĩnh
+      - generic [ref=f4e30]:
+        - link "Đăng nhập" [ref=f4e31] [cursor=pointer]:
+          - /url: /dang-nhap
+        - text: ·
+        - link "Tài khoản" [ref=f4e32] [cursor=pointer]:
+          - /url: /tai-khoan
+      - link "Nguồn ảnh" [ref=f4e34] [cursor=pointer]:
+        - /url: /nguon-anh
+  - button "Open Next.js Dev Tools" [ref=f4e40] [cursor=pointer]

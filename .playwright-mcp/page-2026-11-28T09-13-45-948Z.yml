@@ -1,0 +1,93 @@
+- generic [active] [ref=f6e1]:
+  - banner [ref=f6e2]:
+    - generic [ref=f6e3]:
+      - link "MẸO Sương Lĩnh" [ref=f6e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f6e5]:
+        - link "Ba lớp" [ref=f6e6] [cursor=pointer]:
+          - /url: /#lop
+        - link "Đăng nhập" [ref=f6e7] [cursor=pointer]:
+          - /url: /dang-nhap
+        - link "Tài khoản" [ref=f6e8] [cursor=pointer]:
+          - /url: /tai-khoan
+  - main [ref=f6e9]:
+    - generic [ref=f6e82]:
+      - img "Thành trì cổ trong làn sương của MẸO Sương Lĩnh" [ref=f6e84]
+      - generic [ref=f6e85]:
+        - heading "MẸO Sương Lĩnh, game nhập vai" [level=1] [ref=f6e86]: MẸO Sương Lĩnh,game nhập vai
+        - paragraph [ref=f6e87]: Chọn Warrior, Mage hoặc Archer và đưa nhân vật từ cấp 1 lên cấp 100.
+        - generic [ref=f6e88]:
+          - link "Tạo tài khoản" [ref=f6e89] [cursor=pointer]:
+            - /url: /dang-nhap
+          - link "Xem ba lớp" [ref=f6e90] [cursor=pointer]:
+            - /url: "#lop"
+    - generic [ref=f6e91]:
+      - heading "Thế giới game" [level=2] [ref=f6e92]
+      - paragraph [ref=f6e93]: Vùng đất MẸO Sương Lĩnh bị màn sương dày che phủ từ nhiều thế kỷ. Lâu đài cổ, rừng thông và đỉnh núi đều giấu những bí mật đang chờ người dũng cảm.
+      - generic [ref=f6e94]:
+        - img "Lâu đài cổ bị sương che phủ" [ref=f6e96]:
+          - generic [ref=f6e97]: Ảnh sẽ được bổ sung
+        - img "Rừng thông trong làn sương" [ref=f6e99]:
+          - generic [ref=f6e100]: Ảnh sẽ được bổ sung
+    - generic [ref=f6e101]:
+      - heading "Ba lớp nhân vật" [level=2] [ref=f6e102]
+      - generic [ref=f6e103]:
+        - article [ref=f6e104]:
+          - img "Minh họa lớp Warrior" [ref=f6e106]:
+            - generic [ref=f6e107]: Ảnh sẽ được bổ sung
+          - heading "Warrior" [level=3] [ref=f6e108]
+          - paragraph [ref=f6e109]: Giáp nặng, kiếm lớn. Đứng tuyến đầu và chịu đòn thay cả đội.
+        - article [ref=f6e110]:
+          - img "Minh họa lớp Mage" [ref=f6e112]:
+            - generic [ref=f6e113]: Ảnh sẽ được bổ sung
+          - heading "Mage" [level=3] [ref=f6e114]
+          - paragraph [ref=f6e115]: Phép thuật từ xa. Máu mỏng nhưng sát thương bùng nổ.
+        - article [ref=f6e116]:
+          - img "Minh họa lớp Archer" [ref=f6e118]:
+            - generic [ref=f6e119]: Ảnh sẽ được bổ sung
+          - heading "Archer" [level=3] [ref=f6e120]
+          - paragraph [ref=f6e121]: Nhanh nhẹn, bắn chính xác từ trong làn sương.
+    - generic [ref=f6e122]:
+      - heading "Chỉ số nhân vật" [level=2] [ref=f6e123]
+      - list [ref=f6e124]:
+        - listitem [ref=f6e125]:
+          - text: 1–100
+          - generic [ref=f6e126]: Cấp độ
+        - listitem [ref=f6e127]:
+          - text: "100"
+          - generic [ref=f6e128]: Máu khởi đầu
+        - listitem [ref=f6e129]:
+          - text: 2–50
+          - generic [ref=f6e130]: Ký tự tên nhân vật
+        - listitem [ref=f6e131]:
+          - text: 6+
+          - generic [ref=f6e132]: Ký tự mật khẩu
+      - img "Bảng chỉ số nhân vật MẸO Sương Lĩnh" [ref=f6e134]
+    - generic [ref=f6e135]:
+      - heading "Ba bước vào game" [level=2] [ref=f6e136]
+      - generic [ref=f6e137]:
+        - generic [ref=f6e138]:
+          - heading "Đăng ký" [level=3] [ref=f6e139]
+          - paragraph [ref=f6e140]: Tạo tài khoản bằng tên và mật khẩu.
+        - generic [ref=f6e141]:
+          - heading "Đăng nhập" [level=3] [ref=f6e142]
+          - paragraph [ref=f6e143]: Vào trang tài khoản của bạn.
+        - generic [ref=f6e144]:
+          - heading "Tạo nhân vật" [level=3] [ref=f6e145]
+          - paragraph [ref=f6e146]: Đặt tên, chọn lớp và bắt đầu.
+      - img "Ba bước bắt đầu chơi MẸO Sương Lĩnh" [ref=f6e148]
+      - link "Tạo tài khoản" [ref=f6e150] [cursor=pointer]:
+        - /url: /dang-nhap
+  - contentinfo [ref=f6e30]:
+    - generic [ref=f6e31]:
+      - strong [ref=f6e32]: MẸO Sương Lĩnh
+      - generic [ref=f6e33]:
+        - link "Đăng nhập" [ref=f6e34] [cursor=pointer]:
+          - /url: /dang-nhap
+        - text: ·
+        - link "Tài khoản" [ref=f6e35] [cursor=pointer]:
+          - /url: /tai-khoan
+      - link "Nguồn ảnh" [ref=f6e37] [cursor=pointer]:
+        - /url: /nguon-anh
+  - button "Open Next.js Dev Tools" [ref=f6e43] [cursor=pointer]
+  - alert [ref=f6e47]: MẸO SƯƠNG LĨNH, GAME NHẬP VAI

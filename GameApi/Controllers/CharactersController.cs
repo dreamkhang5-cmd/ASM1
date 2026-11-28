@@ -18,6 +18,19 @@ public class CharactersController : ControllerBase
         _characterService = characterService;
     }
 
+    [HttpGet]
+    public async Task<IActionResult> GetAll()
+    {
+        var accountId = GetAccountId();
+        if (accountId is null)
+        {
+            return Unauthorized();
+        }
+
+        var characters = await _characterService.GetAllAsync(accountId.Value);
+        return Ok(characters);
+    }
+
     [HttpPost]
     public async Task<IActionResult> Create(CreateCharacterRequest request)
     {
@@ -47,6 +60,24 @@ public class CharactersController : ControllerBase
         }
 
         return Ok(character);
+    }
+
+    [HttpDelete("{id:int}")]
+    public async Task<IActionResult> Delete(int id)
+    {
+        var accountId = GetAccountId();
+        if (accountId is null)
+        {
+            return Unauthorized();
+        }
+
+        var deleted = await _characterService.DeleteAsync(accountId.Value, id);
+        if (!deleted)
+        {
+            return NotFound(new { message = "Không tìm thấy nhân vật của bạn" });
+        }
+
+        return NoContent();
     }
 
     private int? GetAccountId()

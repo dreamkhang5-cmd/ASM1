@@ -1,0 +1,63 @@
+- generic [ref=f8e1]:
+  - banner [ref=f8e2]:
+    - generic [ref=f8e3]:
+      - link "MẸO Sương Lĩnh" [ref=f8e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f8e5]:
+        - link "Ba lớp" [ref=f8e6] [cursor=pointer]:
+          - /url: /#lop
+        - link "Đăng nhập" [ref=f8e7] [cursor=pointer]:
+          - /url: /dang-nhap
+        - link "Tài khoản" [ref=f8e8] [cursor=pointer]:
+          - /url: /tai-khoan
+  - main [ref=f8e9]:
+    - generic [ref=f8e47]:
+      - generic [ref=f8e48]:
+        - generic [ref=f8e49]:
+          - heading "Nhân vật của bạn" [level=1] [ref=f8e50]
+          - generic [ref=f8e51]:
+            - text: "Tài khoản:"
+            - strong [ref=f8e52]: feuser20261128a
+        - button "Đăng xuất" [ref=f8e53] [cursor=pointer]
+      - generic [ref=f8e54]:
+        - heading "Tạo nhân vật" [level=2] [ref=f8e55]
+        - generic [ref=f8e56]:
+          - generic [ref=f8e57]:
+            - generic [ref=f8e58]: Tên nhân vật (2 đến 50 ký tự)
+            - textbox "Tên nhân vật (2 đến 50 ký tự)" [active] [ref=f8e59]: A
+          - generic [ref=f8e60]:
+            - generic [ref=f8e61]: Lớp
+            - combobox "Lớp" [ref=f8e62]:
+              - option "Warrior" [selected]
+              - option "Mage"
+              - option "Archer"
+          - button "Tạo nhân vật" [ref=f8e63] [cursor=pointer]
+      - table [ref=f8e65]:
+        - rowgroup [ref=f8e66]:
+          - row [ref=f8e67]:
+            - columnheader "Tên" [ref=f8e68]
+            - columnheader "Lớp" [ref=f8e69]
+            - columnheader "Cấp" [ref=f8e70]
+            - columnheader "HP" [ref=f8e71]
+            - columnheader [ref=f8e72]
+        - rowgroup [ref=f8e73]:
+          - row [ref=f8e74]:
+            - cell "Chiến Binh FE" [ref=f8e75]
+            - cell "Warrior" [ref=f8e76]
+            - cell "1" [ref=f8e77]
+            - cell "100" [ref=f8e78]
+            - cell [ref=f8e79]:
+              - button "Xóa Chiến Binh FE" [ref=f8e80] [cursor=pointer]: Xóa
+  - contentinfo [ref=f8e30]:
+    - generic [ref=f8e31]:
+      - strong [ref=f8e32]: MẸO Sương Lĩnh
+      - generic [ref=f8e33]:
+        - link "Đăng nhập" [ref=f8e34] [cursor=pointer]:
+          - /url: /dang-nhap
+        - text: ·
+        - link "Tài khoản" [ref=f8e35] [cursor=pointer]:
+          - /url: /tai-khoan
+      - link "Nguồn ảnh" [ref=f8e37] [cursor=pointer]:
+        - /url: /nguon-anh
+  - button "Open Next.js Dev Tools" [ref=f8e43] [cursor=pointer]
+  - alert [ref=f8e81]: NHÂN VẬT CỦA BẠN
