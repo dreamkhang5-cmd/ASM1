@@ -1,0 +1,44 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "MẸO Sương Lĩnh" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f1e5]:
+        - link "Trang chủ" [ref=f1e6] [cursor=pointer]:
+          - /url: /
+        - link "Tài khoản" [ref=f1e7] [cursor=pointer]:
+          - /url: /tai-khoan
+        - link "Nạp tiền" [ref=f1e8] [cursor=pointer]:
+          - /url: /nap-tien
+        - button "Đăng xuất" [ref=f1e9] [cursor=pointer]
+  - main [ref=f1e10]:
+    - generic [ref=f1e11]:
+      - heading "Đăng nhập" [level=1] [ref=f1e13]
+      - generic [ref=f1e14]:
+        - generic [ref=f1e15]:
+          - heading "Đã có tài khoản" [level=2] [ref=f1e16]
+          - generic [ref=f1e17]: Tên đăng nhập
+          - textbox "Tên đăng nhập" [ref=f1e18]
+          - generic [ref=f1e19]: Mật khẩu
+          - textbox "Mật khẩu" [ref=f1e20]
+          - button "Đăng nhập" [ref=f1e22] [cursor=pointer]
+        - generic [ref=f1e23]:
+          - heading "Tạo tài khoản mới" [level=2] [ref=f1e24]
+          - generic [ref=f1e25]: Tên đăng nhập (3 đến 50 ký tự)
+          - textbox "Tên đăng nhập (3 đến 50 ký tự)" [ref=f1e26]
+          - generic [ref=f1e27]: Mật khẩu (từ 6 ký tự)
+          - textbox "Mật khẩu (từ 6 ký tự)" [ref=f1e28]
+          - paragraph [ref=f1e40]: Đã tạo tài khoản feplay2250. Hãy đăng nhập ở form bên cạnh.
+          - button "Tạo tài khoản" [ref=f1e30] [cursor=pointer]
+  - contentinfo [ref=f1e31]:
+    - generic [ref=f1e32]:
+      - strong [ref=f1e33]: MẸO Sương Lĩnh
+      - generic [ref=f1e34]:
+        - link "Đăng nhập" [ref=f1e35] [cursor=pointer]:
+          - /url: /dang-nhap
+        - text: ·
+        - link "Tài khoản" [ref=f1e36] [cursor=pointer]:
+          - /url: /tai-khoan
+      - link "Nguồn ảnh" [ref=f1e38] [cursor=pointer]:
+        - /url: /nguon-anh
+  - alert [ref=f1e39]

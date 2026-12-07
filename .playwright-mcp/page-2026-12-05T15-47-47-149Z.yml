@@ -1,0 +1,85 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - link "MẸO Sương Lĩnh" [ref=f3e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f3e5]:
+        - link "Trang chủ" [ref=f3e6] [cursor=pointer]:
+          - /url: /
+        - link "Đăng nhập" [ref=f3e121] [cursor=pointer]:
+          - /url: /dang-nhap
+  - main [ref=f3e10]:
+    - generic [ref=f3e122]:
+      - img "Thành trì cổ trong làn sương của MẸO Sương Lĩnh" [ref=f3e124]
+      - generic [ref=f3e125]:
+        - heading "MẸO Sương Lĩnh, game nhập vai" [level=1] [ref=f3e126]: MẸO Sương Lĩnh,game nhập vai
+        - paragraph [ref=f3e127]: Chọn Warrior, Mage hoặc Archer và đưa nhân vật từ cấp 1 lên cấp 100.
+        - generic [ref=f3e128]:
+          - link "Tạo tài khoản" [ref=f3e129] [cursor=pointer]:
+            - /url: /dang-nhap
+          - link "Xem ba lớp" [ref=f3e130] [cursor=pointer]:
+            - /url: "#lop"
+    - generic [ref=f3e131]:
+      - heading "Thế giới game" [level=2] [ref=f3e132]
+      - paragraph [ref=f3e133]: Vùng đất MẸO Sương Lĩnh bị màn sương dày che phủ từ nhiều thế kỷ. Lâu đài cổ, rừng thông và đỉnh núi đều giấu những bí mật đang chờ người dũng cảm.
+      - generic [ref=f3e134]:
+        - img "Lâu đài cổ bị sương che phủ" [ref=f3e136]
+        - img "Rừng thông trong làn sương" [ref=f3e138]
+    - generic [ref=f3e139]:
+      - heading "Ba lớp nhân vật" [level=2] [ref=f3e140]
+      - generic [ref=f3e141]:
+        - article [ref=f3e142]:
+          - img "Minh họa lớp Warrior" [ref=f3e144]
+          - heading "Warrior" [level=3] [ref=f3e145]
+          - paragraph [ref=f3e146]: Giáp nặng, kiếm lớn. Đứng tuyến đầu và chịu đòn thay cả đội.
+        - article [ref=f3e147]:
+          - img "Minh họa lớp Mage" [ref=f3e149]
+          - heading "Mage" [level=3] [ref=f3e150]
+          - paragraph [ref=f3e151]: Phép thuật từ xa. Máu mỏng nhưng sát thương bùng nổ.
+        - article [ref=f3e152]:
+          - img "Minh họa lớp Archer" [ref=f3e154]
+          - heading "Archer" [level=3] [ref=f3e155]
+          - paragraph [ref=f3e156]: Nhanh nhẹn, bắn chính xác từ trong làn sương.
+    - generic [ref=f3e157]:
+      - heading "Chỉ số nhân vật" [level=2] [ref=f3e158]
+      - list [ref=f3e159]:
+        - listitem [ref=f3e160]:
+          - text: 1–100
+          - generic [ref=f3e161]: Cấp độ
+        - listitem [ref=f3e162]:
+          - text: "100"
+          - generic [ref=f3e163]: Máu khởi đầu
+        - listitem [ref=f3e164]:
+          - text: 2–50
+          - generic [ref=f3e165]: Ký tự tên nhân vật
+        - listitem [ref=f3e166]:
+          - text: 6+
+          - generic [ref=f3e167]: Ký tự mật khẩu
+      - img "Bảng chỉ số nhân vật MẸO Sương Lĩnh" [ref=f3e169]
+    - generic [ref=f3e170]:
+      - heading "Ba bước vào game" [level=2] [ref=f3e171]
+      - generic [ref=f3e172]:
+        - generic [ref=f3e173]:
+          - heading "Đăng ký" [level=3] [ref=f3e174]
+          - paragraph [ref=f3e175]: Tạo tài khoản bằng tên và mật khẩu.
+        - generic [ref=f3e176]:
+          - heading "Đăng nhập" [level=3] [ref=f3e177]
+          - paragraph [ref=f3e178]: Vào trang tài khoản của bạn.
+        - generic [ref=f3e179]:
+          - heading "Tạo nhân vật" [level=3] [ref=f3e180]
+          - paragraph [ref=f3e181]: Đặt tên, chọn lớp và bắt đầu.
+      - img "Ba bước bắt đầu chơi MẸO Sương Lĩnh" [ref=f3e183]
+      - link "Tạo tài khoản" [ref=f3e185] [cursor=pointer]:
+        - /url: /dang-nhap
+  - contentinfo [ref=f3e49]:
+    - generic [ref=f3e50]:
+      - strong [ref=f3e51]: MẸO Sương Lĩnh
+      - generic [ref=f3e52]:
+        - link "Đăng nhập" [ref=f3e53] [cursor=pointer]:
+          - /url: /dang-nhap
+        - text: ·
+        - link "Tài khoản" [ref=f3e54] [cursor=pointer]:
+          - /url: /tai-khoan
+      - link "Nguồn ảnh" [ref=f3e56] [cursor=pointer]:
+        - /url: /nguon-anh
+  - alert [ref=f3e57]

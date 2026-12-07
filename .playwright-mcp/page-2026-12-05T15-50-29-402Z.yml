@@ -1,0 +1,123 @@
+- generic [ref=f5e1]:
+  - banner [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - link "MẸO Sương Lĩnh" [ref=f5e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f5e5]:
+        - link "Trang chủ" [ref=f5e6] [cursor=pointer]:
+          - /url: /
+        - link "Quản trị" [ref=f5e7] [cursor=pointer]:
+          - /url: /quan-tri
+        - button "Đăng xuất" [ref=f5e8] [cursor=pointer]
+  - main [ref=f5e9]:
+    - generic [ref=f5e10]:
+      - generic [ref=f5e11]:
+        - heading "Quản trị" [level=1] [ref=f5e12]
+        - button "Làm mới" [ref=f5e13] [cursor=pointer]
+      - generic [ref=f5e14]:
+        - button "Đơn nạp" [ref=f5e15] [cursor=pointer]
+        - button "Tài khoản" [ref=f5e16] [cursor=pointer]
+        - button "Nhân vật" [active] [ref=f5e17] [cursor=pointer]
+      - paragraph [ref=f5e181]: "Đã từ chối đơn #4."
+      - table [ref=f5e326]:
+        - rowgroup [ref=f5e327]:
+          - row [ref=f5e328]:
+            - columnheader "#" [ref=f5e329]
+            - columnheader "Tên" [ref=f5e330]
+            - columnheader "Chủ sở hữu" [ref=f5e331]
+            - columnheader "Lớp" [ref=f5e332]
+            - columnheader "Cấp" [ref=f5e333]
+            - columnheader "HP" [ref=f5e334]
+            - columnheader "Công" [ref=f5e335]
+            - columnheader "Thủ" [ref=f5e336]
+            - columnheader [ref=f5e337]
+        - rowgroup [ref=f5e338]:
+          - row [ref=f5e339]:
+            - cell "1" [ref=f5e340]
+            - cell "Hiep Si Rong" [ref=f5e341]
+            - cell "sinhvien01" [ref=f5e342]
+            - cell "Warrior" [ref=f5e343]
+            - cell "5" [ref=f5e344]
+            - cell "230" [ref=f5e345]
+            - cell "24" [ref=f5e346]
+            - cell "22" [ref=f5e347]
+            - cell [ref=f5e348]:
+              - button "Xóa" [ref=f5e349] [cursor=pointer]
+          - row [ref=f5e350]:
+            - cell "2" [ref=f5e351]
+            - cell "Phap Su" [ref=f5e352]
+            - cell "sinhvien02" [ref=f5e353]
+            - cell "Mage" [ref=f5e354]
+            - cell "1" [ref=f5e355]
+            - cell "90" [ref=f5e356]
+            - cell "18" [ref=f5e357]
+            - cell "4" [ref=f5e358]
+            - cell [ref=f5e359]:
+              - button "Xóa" [ref=f5e360] [cursor=pointer]
+          - row [ref=f5e361]:
+            - cell "5" [ref=f5e362]
+            - cell "Nguyễn Phước Khang" [ref=f5e363]
+            - cell "Khang" [ref=f5e364]
+            - cell "Mage" [ref=f5e365]
+            - cell "1" [ref=f5e366]
+            - cell "90" [ref=f5e367]
+            - cell "18" [ref=f5e368]
+            - cell "4" [ref=f5e369]
+            - cell [ref=f5e370]:
+              - button "Xóa" [ref=f5e371] [cursor=pointer]
+          - row [ref=f5e372]:
+            - cell "6" [ref=f5e373]
+            - cell "Chiến Binh FE" [ref=f5e374]
+            - cell "feuser20261128a" [ref=f5e375]
+            - cell "Warrior" [ref=f5e376]
+            - cell "1" [ref=f5e377]
+            - cell "150" [ref=f5e378]
+            - cell "12" [ref=f5e379]
+            - cell "10" [ref=f5e380]
+            - cell [ref=f5e381]:
+              - button "Xóa" [ref=f5e382] [cursor=pointer]
+          - row [ref=f5e383]:
+            - cell "9" [ref=f5e384]
+            - cell "Chiến Binh FE" [ref=f5e385]
+            - cell "Khang" [ref=f5e386]
+            - cell "Mage" [ref=f5e387]
+            - cell "1" [ref=f5e388]
+            - cell "90" [ref=f5e389]
+            - cell "18" [ref=f5e390]
+            - cell "4" [ref=f5e391]
+            - cell [ref=f5e392]:
+              - button "Xóa" [ref=f5e393] [cursor=pointer]
+          - row [ref=f5e394]:
+            - cell "10" [ref=f5e395]
+            - cell "Arthur2" [ref=f5e396]
+            - cell "player83529116" [ref=f5e397]
+            - cell "Warrior" [ref=f5e398]
+            - cell "5" [ref=f5e399]
+            - cell "230" [ref=f5e400]
+            - cell "24" [ref=f5e401]
+            - cell "22" [ref=f5e402]
+            - cell [ref=f5e403]:
+              - button "Xóa" [ref=f5e404] [cursor=pointer]
+          - row [ref=f5e405]:
+            - cell "11" [ref=f5e406]
+            - cell "FeArcher" [ref=f5e407]
+            - cell "feplay2250" [ref=f5e408]
+            - cell "Archer" [ref=f5e409]
+            - cell "2" [ref=f5e410]
+            - cell "124" [ref=f5e411]
+            - cell "19" [ref=f5e412]
+            - cell "8" [ref=f5e413]
+            - cell [ref=f5e414]:
+              - button "Xóa" [ref=f5e415] [cursor=pointer]
+  - contentinfo [ref=f5e23]:
+    - generic [ref=f5e24]:
+      - strong [ref=f5e25]: MẸO Sương Lĩnh
+      - generic [ref=f5e26]:
+        - link "Đăng nhập" [ref=f5e27] [cursor=pointer]:
+          - /url: /dang-nhap
+        - text: ·
+        - link "Tài khoản" [ref=f5e28] [cursor=pointer]:
+          - /url: /tai-khoan
+      - link "Nguồn ảnh" [ref=f5e30] [cursor=pointer]:
+        - /url: /nguon-anh
+  - alert [ref=f5e31]

@@ -1,0 +1,131 @@
+- generic [ref=f5e1]:
+  - banner [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - link "MẸO Sương Lĩnh" [ref=f5e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f5e5]:
+        - link "Trang chủ" [ref=f5e6] [cursor=pointer]:
+          - /url: /
+        - link "Quản trị" [ref=f5e7] [cursor=pointer]:
+          - /url: /quan-tri
+        - button "Đăng xuất" [ref=f5e8] [cursor=pointer]
+  - main [ref=f5e9]:
+    - generic [ref=f5e10]:
+      - generic [ref=f5e11]:
+        - heading "Quản trị" [level=1] [ref=f5e12]
+        - button "Làm mới" [ref=f5e13] [cursor=pointer]
+      - generic [ref=f5e14]:
+        - button "Đơn nạp" [ref=f5e15] [cursor=pointer]
+        - button "Tài khoản" [active] [ref=f5e16] [cursor=pointer]
+        - button "Nhân vật" [ref=f5e17] [cursor=pointer]
+      - paragraph [ref=f5e181]: "Đã từ chối đơn #4."
+      - table [ref=f5e226]:
+        - rowgroup [ref=f5e227]:
+          - row [ref=f5e228]:
+            - columnheader "#" [ref=f5e229]
+            - columnheader "Tên đăng nhập" [ref=f5e230]
+            - columnheader "AccountCode" [ref=f5e231]
+            - columnheader "Role" [ref=f5e232]
+            - columnheader "Số dư" [ref=f5e233]
+            - columnheader "Số nhân vật" [ref=f5e234]
+        - rowgroup [ref=f5e235]:
+          - row [ref=f5e236]:
+            - cell "1" [ref=f5e237]
+            - cell "sinhvien01" [ref=f5e238]
+            - cell [ref=f5e239]:
+              - code [ref=f5e240]: ACC000001
+            - cell "Player" [ref=f5e241]
+            - cell "0 Xu" [ref=f5e242]
+            - cell "1" [ref=f5e243]
+          - row [ref=f5e244]:
+            - cell "2" [ref=f5e245]
+            - cell "sinhvien02" [ref=f5e246]
+            - cell [ref=f5e247]:
+              - code [ref=f5e248]: ACC000002
+            - cell "Player" [ref=f5e249]
+            - cell "0 Xu" [ref=f5e250]
+            - cell "1" [ref=f5e251]
+          - row [ref=f5e252]:
+            - cell "3" [ref=f5e253]
+            - cell "lab56_3e1c09" [ref=f5e254]
+            - cell [ref=f5e255]:
+              - code [ref=f5e256]: ACC000003
+            - cell "Player" [ref=f5e257]
+            - cell "0 Xu" [ref=f5e258]
+            - cell "0" [ref=f5e259]
+          - row [ref=f5e260]:
+            - cell "4" [ref=f5e261]
+            - cell "lab56b_3e1c09" [ref=f5e262]
+            - cell [ref=f5e263]:
+              - code [ref=f5e264]: ACC000004
+            - cell "Player" [ref=f5e265]
+            - cell "0 Xu" [ref=f5e266]
+            - cell "0" [ref=f5e267]
+          - row [ref=f5e268]:
+            - cell "5" [ref=f5e269]
+            - cell "Khang" [ref=f5e270]
+            - cell [ref=f5e271]:
+              - code [ref=f5e272]: ACC000005
+            - cell "Player" [ref=f5e273]
+            - cell "0 Xu" [ref=f5e274]
+            - cell "2" [ref=f5e275]
+          - row [ref=f5e276]:
+            - cell "6" [ref=f5e277]
+            - cell "feuser20261128a" [ref=f5e278]
+            - cell [ref=f5e279]:
+              - code [ref=f5e280]: ACC000006
+            - cell "Player" [ref=f5e281]
+            - cell "0 Xu" [ref=f5e282]
+            - cell "1" [ref=f5e283]
+          - row [ref=f5e284]:
+            - cell "7" [ref=f5e285]
+            - cell "admin" [ref=f5e286]
+            - cell [ref=f5e287]:
+              - code [ref=f5e288]: ACCADMIN00
+            - cell "Admin" [ref=f5e289]
+            - cell "0 Xu" [ref=f5e290]
+            - cell "0" [ref=f5e291]
+          - row [ref=f5e292]:
+            - cell "8" [ref=f5e293]
+            - cell "player83529116" [ref=f5e294]
+            - cell [ref=f5e295]:
+              - code [ref=f5e296]: ACC000008
+            - cell "Player" [ref=f5e297]
+            - cell "525 Xu" [ref=f5e298]
+            - cell "1" [ref=f5e299]
+          - row [ref=f5e300]:
+            - cell "9" [ref=f5e301]
+            - cell "player83529116b" [ref=f5e302]
+            - cell [ref=f5e303]:
+              - code [ref=f5e304]: ACC000009
+            - cell "Player" [ref=f5e305]
+            - cell "0 Xu" [ref=f5e306]
+            - cell "0" [ref=f5e307]
+          - row [ref=f5e308]:
+            - cell "10" [ref=f5e309]
+            - cell "utc83933095" [ref=f5e310]
+            - cell [ref=f5e311]:
+              - code [ref=f5e312]: ACC000010
+            - cell "Player" [ref=f5e313]
+            - cell "0 Xu" [ref=f5e314]
+            - cell "0" [ref=f5e315]
+          - row [ref=f5e316]:
+            - cell "11" [ref=f5e317]
+            - cell "feplay2250" [ref=f5e318]
+            - cell [ref=f5e319]:
+              - code [ref=f5e320]: ACC000011
+            - cell "Player" [ref=f5e321]
+            - cell "525 Xu" [ref=f5e322]
+            - cell "1" [ref=f5e323]
+  - contentinfo [ref=f5e23]:
+    - generic [ref=f5e24]:
+      - strong [ref=f5e25]: MẸO Sương Lĩnh
+      - generic [ref=f5e26]:
+        - link "Đăng nhập" [ref=f5e27] [cursor=pointer]:
+          - /url: /dang-nhap
+        - text: ·
+        - link "Tài khoản" [ref=f5e28] [cursor=pointer]:
+          - /url: /tai-khoan
+      - link "Nguồn ảnh" [ref=f5e30] [cursor=pointer]:
+        - /url: /nguon-anh
+  - alert [ref=f5e31]

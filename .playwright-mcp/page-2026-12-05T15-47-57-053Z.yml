@@ -1,0 +1,82 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - link "MẸO Sương Lĩnh" [ref=f4e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f4e5]:
+        - link "Trang chủ" [ref=f4e6] [cursor=pointer]:
+          - /url: /
+        - link "Quản trị" [ref=f4e38] [cursor=pointer]:
+          - /url: /quan-tri
+        - button "Đăng xuất" [ref=f4e39] [cursor=pointer]
+  - main [ref=f4e8]:
+    - generic [ref=f4e40]:
+      - generic [ref=f4e41]:
+        - heading "Quản trị" [level=1] [ref=f4e42]
+        - button "Làm mới" [ref=f4e43] [cursor=pointer]
+      - generic [ref=f4e44]:
+        - button "Đơn nạp" [ref=f4e45] [cursor=pointer]
+        - button "Tài khoản" [ref=f4e46] [cursor=pointer]
+        - button "Nhân vật" [ref=f4e47] [cursor=pointer]
+      - generic [ref=f4e48]:
+        - generic [ref=f4e49]:
+          - generic [ref=f4e50]: Lọc trạng thái
+          - combobox "Lọc trạng thái" [ref=f4e51]:
+            - option "Chờ duyệt" [selected]
+            - option "Đã duyệt"
+            - option "Từ chối"
+            - option "Đã hủy"
+        - table [ref=f4e53]:
+          - rowgroup [ref=f4e54]:
+            - row [ref=f4e55]:
+              - columnheader "#" [ref=f4e56]
+              - columnheader "Người nạp" [ref=f4e57]
+              - columnheader "AccountCode" [ref=f4e58]
+              - columnheader "Gói" [ref=f4e59]
+              - columnheader "Số tiền" [ref=f4e60]
+              - columnheader "Xu nhận" [ref=f4e61]
+              - columnheader "Tạo lúc" [ref=f4e62]
+              - columnheader "Trạng thái" [ref=f4e63]
+              - columnheader "Ghi chú" [ref=f4e64]
+              - columnheader [ref=f4e65]
+          - rowgroup [ref=f4e66]:
+            - row [ref=f4e67]:
+              - cell "6" [ref=f4e68]
+              - cell [ref=f4e69]
+              - cell [ref=f4e70]:
+                - code [ref=f4e71]: ACC000011
+              - cell "Gói Bạc" [ref=f4e72]
+              - cell "50.000 ₫" [ref=f4e73]
+              - cell "525 Xu" [ref=f4e74]
+              - cell "22:47:37 05/12/2026" [ref=f4e75]
+              - cell "Chờ duyệt" [ref=f4e76]
+              - cell "—" [ref=f4e78]
+              - cell [ref=f4e79]:
+                - button "Duyệt" [ref=f4e80] [cursor=pointer]
+                - button "Từ chối" [ref=f4e81] [cursor=pointer]
+            - row [ref=f4e82]:
+              - cell "4" [ref=f4e83]
+              - cell [ref=f4e84]
+              - cell [ref=f4e85]:
+                - code [ref=f4e86]: ACC000010
+              - cell "Gói Đồng" [ref=f4e87]
+              - cell "20.000 ₫" [ref=f4e88]
+              - cell "200 Xu" [ref=f4e89]
+              - cell "22:18:53 05/12/2026" [ref=f4e90]
+              - cell "Chờ duyệt" [ref=f4e91]
+              - cell "—" [ref=f4e93]
+              - cell [ref=f4e94]:
+                - button "Duyệt" [ref=f4e95] [cursor=pointer]
+                - button "Từ chối" [ref=f4e96] [cursor=pointer]
+  - contentinfo [ref=f4e29]:
+    - generic [ref=f4e30]:
+      - strong [ref=f4e31]: MẸO Sương Lĩnh
+      - generic [ref=f4e32]:
+        - link "Đăng nhập" [ref=f4e33] [cursor=pointer]:
+          - /url: /dang-nhap
+        - text: ·
+        - link "Tài khoản" [ref=f4e34] [cursor=pointer]:
+          - /url: /tai-khoan
+      - link "Nguồn ảnh" [ref=f4e36] [cursor=pointer]:
+        - /url: /nguon-anh
+  - alert [ref=f4e37]: QUẢN TRỊ

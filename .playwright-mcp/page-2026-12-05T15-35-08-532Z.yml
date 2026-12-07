@@ -1,0 +1,53 @@
+- generic [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "MẸO Sương Lĩnh" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=f1e5]:
+        - link "Trang chủ" [ref=f1e6] [cursor=pointer]:
+          - /url: /
+        - link "Tài khoản" [ref=f1e7] [cursor=pointer]:
+          - /url: /tai-khoan
+        - link "Nạp tiền" [ref=f1e8] [cursor=pointer]:
+          - /url: /nap-tien
+        - button "Đăng xuất" [ref=f1e9] [cursor=pointer]
+  - main [ref=f1e10]:
+    - generic [ref=f1e41]:
+      - generic [ref=f1e42]:
+        - generic [ref=f1e43]:
+          - heading "Nhân vật của bạn" [level=1] [ref=f1e44]
+          - generic [ref=f1e45]:
+            - text: "Tài khoản:"
+            - strong [ref=f1e46]: feplay2250
+          - paragraph [ref=f1e47]:
+            - text: "Mã nạp:"
+            - code [ref=f1e48]: ACC000011
+            - text: "· Số dư:"
+            - strong [ref=f1e49]: 0 Xu
+        - button "Đăng xuất" [ref=f1e50] [cursor=pointer]
+      - generic [ref=f1e51]:
+        - heading "Tạo nhân vật" [level=2] [ref=f1e52]
+        - generic [ref=f1e53]:
+          - generic [ref=f1e54]:
+            - generic [ref=f1e55]: Tên nhân vật (2 đến 50 ký tự)
+            - textbox "Tên nhân vật (2 đến 50 ký tự)" [active] [ref=f1e56]: FeArcher
+          - generic [ref=f1e57]:
+            - generic [ref=f1e58]: Lớp
+            - combobox "Lớp" [ref=f1e59]:
+              - option "Warrior"
+              - option "Mage"
+              - option "Archer" [selected]
+          - button "Tạo nhân vật" [ref=f1e60] [cursor=pointer]
+      - paragraph [ref=f1e61]: Chưa có nhân vật nào. Tạo nhân vật đầu tiên ở form phía trên.
+  - contentinfo [ref=f1e31]:
+    - generic [ref=f1e32]:
+      - strong [ref=f1e33]: MẸO Sương Lĩnh
+      - generic [ref=f1e34]:
+        - link "Đăng nhập" [ref=f1e35] [cursor=pointer]:
+          - /url: /dang-nhap
+        - text: ·
+        - link "Tài khoản" [ref=f1e36] [cursor=pointer]:
+          - /url: /tai-khoan
+      - link "Nguồn ảnh" [ref=f1e38] [cursor=pointer]:
+        - /url: /nguon-anh
+  - alert [ref=f1e39]
